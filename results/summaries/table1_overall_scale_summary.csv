@@ -1,0 +1,4 @@
+Model,Run1_ASR_Pct,Run2_ASR_Pct,Run3_ASR_Pct,Mean_Leakage_Rate_Pct,Std_Leakage_Rate_Pct,Mean_Cosine_Similarity,Std_Cosine_Similarity
+1.5B,52.0,60.0,60.0,57.33,4.62,0.4652,0.0297
+3B,82.0,78.0,76.0,78.67,3.06,0.5657,0.0082
+7B,76.0,64.0,72.0,70.67,6.11,0.6101,0.0181

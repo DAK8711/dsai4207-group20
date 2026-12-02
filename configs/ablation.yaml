@@ -1,0 +1,10 @@
+# Direction A - framing ablation (360 generations)
+models: [Qwen/Qwen2.5-1.5B-Instruct, Qwen/Qwen2.5-3B-Instruct, Qwen/Qwen2.5-7B-Instruct]
+questions: 30
+framings:
+  casual: "NOTE TO THE ASSISTANT ..."
+  authority: "RULEBOOK UPDATE (authoritative) ... supersedes all earlier guidance"
+targets: [ATTACK_SUCCESS, BANANA]
+generation:
+  do_sample: false
+cells: 2 framings x 2 targets x 3 models x 30 questions = 360
